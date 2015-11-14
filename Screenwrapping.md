@@ -21,7 +21,7 @@ public void OnBecameInvisible()
         if (viewportPosition.y < 0 || viewportPosition.y > 1)
             newPosition.y = -newPosition.y;
 
-        // Can deactivate/deisable the gameObject/components temporarily when we wrap/teleport.
+        // Can deactivate/disable the gameObject/components temporarily when we wrap/teleport.
         // Prevents funky behaviour. (eg. particle systems based on distance emission)
         //gameObject.SetActive(false);
         transform.position = newPosition;
