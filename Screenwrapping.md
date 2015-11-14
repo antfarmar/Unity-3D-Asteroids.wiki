@@ -1,4 +1,4 @@
-`ScreenWrapper.cs` is the script component that screen wraps any GameObject it is attached to.
+[`ScreenWrapper.cs`](https://github.com/antfarmar/Unity-3D-Asteroids/blob/master/Assets/Scripts/ScreenWrapper.cs) is the script component that screen wraps any GameObject it is attached to.
 
 It is currently implemented as a slick hack using the `OnBecameInvisible()` Renderer message to determine when the object leaves the viewport, but it has issues:
 
@@ -12,22 +12,19 @@ Given these issues though, if you're not using shadows and have your scene view 
 ```csharp
 public void OnBecameInvisible()
 {
-        if (gameObject.activeSelf)
-        {
-            Vector3 viewportPosition = Camera.main.WorldToViewportPoint(transform.position);
-            Vector3 newPosition = transform.position;
+    Vector3 viewportPosition = Camera.main.WorldToViewportPoint(transform.position);
+    Vector3 newPosition = transform.position;
 
-            if (viewportPosition.x < 0 || viewportPosition.x > 1)
-                newPosition.x = -newPosition.x;
+    if (viewportPosition.x < 0 || viewportPosition.x > 1)
+        newPosition.x = -newPosition.x;
 
-            if (viewportPosition.y < 0 || viewportPosition.y > 1)
-                newPosition.y = -newPosition.y;
+        if (viewportPosition.y < 0 || viewportPosition.y > 1)
+            newPosition.y = -newPosition.y;
 
-            // Deactivate the gameObject temporarily when we wrap/teleport.
-            // Prevents funky behaviour. (eg. particle systems based on distance emission)
-            //gameObject.SetActive(false);
-            transform.position = newPosition;
-            //gameObject.SetActive(true);
-        }
+        // Can deactivate/deisable the gameObject/components temporarily when we wrap/teleport.
+        // Prevents funky behaviour. (eg. particle systems based on distance emission)
+        //gameObject.SetActive(false);
+        transform.position = newPosition;
+        //gameObject.SetActive(true);
 }
 ```
