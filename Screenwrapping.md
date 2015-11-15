@@ -6,6 +6,7 @@ It is currently implemented as a slick hack using the `OnBecameInvisible()` Rend
 * An object is considered ***visible*** when it needs to be ***rendered*** in the scene.
 * So it might ***not be actually visible*** by any camera, but ***still needs to be rendered*** for shadows for example.
 * Also, when running in the editor, the ***scene view*** cameras will also cause this function to be called.
+* Rare edge cases where the ship is caught in floating-point limbo.
 
 Given these issues though, if you're not using shadows and have your scene view off or zoomed in slightly more than the game view when playtesting, you're pretty much good to go.
 
