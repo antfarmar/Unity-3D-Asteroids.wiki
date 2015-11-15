@@ -9,7 +9,7 @@
 * A great introduction, not really production ready.
 * Improvable.
 
-3 basic scripts:
+####3 basic scripts:
 * A script which recycles a bullet after a period of time.
 * A script which rapidly fires bullets (which are reused from the object pool).
 * A script which manages the object pool itself.
