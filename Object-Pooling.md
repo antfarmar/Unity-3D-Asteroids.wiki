@@ -1,7 +1,7 @@
 #Object Pooling
 
 * Object pooling is a relatively common practice in games.
-* By reusing your GameObjects instead of destroying and recreating them you can save precious CPU cycles.
+* Reusing GameObjects instead of destroying and instantiating them again saves limited CPU cycles.
 
 ####Unity Live Training: [Object Pooling Link](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 * A lot of free scripts and tutorials on the subject.
