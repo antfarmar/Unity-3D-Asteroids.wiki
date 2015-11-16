@@ -1,4 +1,5 @@
-# Managers: Game/Sound/Level/Object/etc.
+# Managers
+#### Game/Sound/Level/Object/etc.
 * usually singletons
 * statically referenced
 * persistent
