@@ -1,4 +1,4 @@
-# Managers
+# Managers: Game/Sound/Level/Object/etc.
 * usually singletons
 * statically referenced
 * persistent
@@ -21,3 +21,5 @@
     * Set clip & play via static method calls to the Sound Manager.
 
 * **Level:** Level building
+
+* **Objects:**Pooling, De/Activating, Registering
