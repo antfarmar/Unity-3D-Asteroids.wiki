@@ -1,7 +1,10 @@
-#Object Pooling: Asteroids & Bullets
+#Object Pooling: Asteroids, Bullets, Explosion Particle Systems
 
-* Object pooling is a relatively common practice in games.
-* Reusing GameObjects instead of destroying and instantiating them again saves limited CPU cycles.
+* Object pooling is a common practice in games. 
+* Reusing Game Objects instead of destroying & instantiating them over and over again saves precious CPU cycles.
+* Necessary optimization for mobile games and large, complex games.
+* Zero-tolerance for Runtime Memory Allocation is a best practice.
+  * See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k)
 
 ####Unity Live Training: [Object Pooling Link](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 * A lot of free scripts and tutorials on the subject.
