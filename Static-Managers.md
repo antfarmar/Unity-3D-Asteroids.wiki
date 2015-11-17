@@ -6,6 +6,7 @@
 * consistent
 
 #### Managers are extremely helpful for:
+* easy accessibility
 * clean code management
 * centralizing data/behaviour
 * preventing component/referencing juggling
