@@ -24,7 +24,7 @@ An Asteroid is a fundamental game object, so it is clearly a prefab.
 * Some things are easier done in the editor or in code.
 * Smaller/quicker build sizes.
 
-**Separate**
+**Specialize Prefabs**
 * This makes it possible to:
   * make changes easily to each type in one place
   * make changes easily without having to change the scene
