@@ -6,7 +6,8 @@
 * Pooling is a necessary runtime memory optimization for mobile games and large, complex games.
 * Memory allocation/deallocation(gc calls) is costly, esp. during runtime.
 * Zero-tolerance for Runtime Memory Allocation is a best practice.
-  * See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k)
+  * See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample Pooling demo.
+    * [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
 
 ####Unity Live Training: [Object Pooling Link](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 * A lot of free scripts and tutorials on the subject.
