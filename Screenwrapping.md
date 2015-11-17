@@ -1,6 +1,6 @@
 [`ScreenWrapper.cs`](https://github.com/antfarmar/Unity-3D-Asteroids/blob/master/Assets/Scripts/ScreenWrapper.cs) is the script component that screen wraps any GameObject it is attached to.
 
-It is currently implemented as a slick hack using the `OnBecameInvisible()` Renderer message to determine when the object leaves the viewport, but it has issues:
+It is currently implemented as a slick hack using the `OnBecameInvisible()` message from `Renderer` to determine when the object leaves the viewport, but it has issues:
 
 #### Issues:
 * An object is considered ***visible*** when it needs to be ***rendered*** in the scene.
