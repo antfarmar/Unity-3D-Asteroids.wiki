@@ -6,9 +6,12 @@ It is currently implemented as a slick hack using the `OnBecameInvisible()` Rend
 * An object is considered ***visible*** when it needs to be ***rendered*** in the scene.
 * So it might ***not be actually visible*** by any camera, but ***still needs to be rendered*** for shadows for example.
 * Also, when running in the editor, the ***scene view*** cameras will also cause this function to be called.
-* Rare edge cases where the ship is caught in floating-point limbo.
+* Rare edge cases where an object is caught in floating-point limbo.
+* Objects have to fully disappear to wrap. No continuity.
+  * Have to create a another "ghost" object to have fake continuity.
+* `Camera.main` throws errors on application quit.
 
-Given these issues though, if you're not using shadows and have your scene view off or zoomed in slightly more than the game view when playtesting, you're pretty much good to go.
+Given these issues though, if you're not using shadows and have your scene view off or zoomed in slightly more than the game view when playtesting, you're pretty much good to go with little code.
 
 ```csharp
 public void OnBecameInvisible()
