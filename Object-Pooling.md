@@ -164,7 +164,10 @@ public class ObjectPoolerScript : MonoBehaviour
     * Though `RemoveAt` from the end of a list in O(1) time as well.
 
 # Queue Implementaion
-
+* Issue: Hot-reloading (recompile during playmode)
+  * Hot-reloading requires you to not use any types which can't be serialized (such as Dictionaries).
+  * Currently uses a Dictionary.
+  
 ```csharp
 using UnityEngine;
 using System.Collections;
