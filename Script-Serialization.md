@@ -1,4 +1,4 @@
-# Serialization
+# Script Serialization
 
 [Manual entry](http://docs.unity3d.com/Manual/script-Serialization.html)
 
