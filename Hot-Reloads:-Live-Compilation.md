@@ -1,6 +1,8 @@
 ## Problem:
 
-When debugging and/or editing code while in playmode, if you save the changes and return to the Unity editor, Unity will hot-reload/live-compile the code. This can be a quite handy time-saver during development, so it is definitely worth investigating this process to be sure your code is compatible with it to preserve it. It is quite a touchy, though:
+##### Hot-Reloading/Live-Compilation is unforgiving.
+
+When debugging and/or editing code while in playmode, if you save the changes and return to the Unity editor, Unity will hot-reload/live-compile the code. This can be a quite handy time-saver during development, so it is definitely worth investigating this process to be sure your code is compatible with it to preserve it. It is quite touchy, though:
 
 The process goes something like this:
 * Unity notices that the code has changed and tries to recompile it.
@@ -20,6 +22,8 @@ There are many reasons why this might go wrong:
 [Blog Post](http://blog.joolsadams.org/2012/11/23/unity3d-live-code-reloading/)
 
 ## Solution
+
+##### Use only serializable types & exploit `OnEnable`/`OnDisable` messages.
 
 * Use ONLY serializable types!
   * It's not that difficult to emulate Dictionaries/Queues with Lists.
