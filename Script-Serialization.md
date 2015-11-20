@@ -24,7 +24,7 @@
 
 #### Further Reading & References:
 
-* [Unity Blog Post (2015)](http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
+* [Unity Blog Post (2014)](http://blogs.unity3d.com/2014/06/24/serialization-in-unity/)
 * [Unity Blog Post (2012)](http://blogs.unity3d.com/2012/10/25/unity-serialization/)
 
 **Scripting Reference**
