@@ -1,3 +1,4 @@
+## Problem:
 
 When debugging and/or editing code while in playmode, if you save the changes and return to the Unity editor, Unity will hot-reload the code (also known as ‘live compilation’).
 
@@ -17,3 +18,11 @@ There are tons of reasons why this might go wrong:
 
 ##### Further Reading:
 [Blog Post](http://blog.joolsadams.org/2012/11/23/unity3d-live-code-reloading/)
+
+## Solution
+
+* Limit your static types & singletons.
+* Static types/singleton instances can be reassigned OnEnable.
+  * It worked with my GameManager public instance.
+* Be cognizant of what you place in OnDisable/OnEnable.
+  * These Event Messages are called on recompilation start/end, respectively.
