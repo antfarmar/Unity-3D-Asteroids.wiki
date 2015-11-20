@@ -14,3 +14,6 @@ There are tons of reasons why this might go wrong:
 * Anything which can’t be serialized...won’t be. That data will be lost, leading to null-references.
 * Static class members aren’t serialized, leading to null-references.
 * Name changes to serialized fields won’t make it through to the new runtime either, leading to null-references.
+
+##### Further Reading:
+[Blog Post](http://blog.joolsadams.org/2012/11/23/unity3d-live-code-reloading/)
