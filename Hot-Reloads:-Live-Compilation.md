@@ -37,3 +37,4 @@ There are many reasons why this might go wrong:
   * Re-assign/initialize static variables here.
   * Don't put place code in here that naturally belongs in `Awake`/`Start`.
     * e.g. Once-only initializations & operations
+* Add [[FormerlySerializedAs("oldFieldName")](http://docs.unity3d.com/ScriptReference/Serialization.FormerlySerializedAsAttribute.html)] to fields _before_ renaming field.
