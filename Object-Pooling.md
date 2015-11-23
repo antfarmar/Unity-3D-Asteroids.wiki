@@ -6,16 +6,24 @@
 * Pooling is a necessary runtime memory optimization for mobile games and large, complex games.
 * Memory allocation/deallocation(gc calls) is costly, esp. during runtime.
 * Zero-tolerance for Runtime Memory Allocation is a best practice.
-  * See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample Pooling demo.
-    * [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+* See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample Pooling demo. [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
 
 * Using pools drastically changes workflow in Unity
   * GameObjects are simply activated/enabled & deactivated/disabled instead of instantiated/destroyed.
     * Objects are no longer disposable one-time-uses. You have to carefully watch/maintain their states.
   * You have to be more careful about what code you place in `OnEnable`/`OnDisable` events.
     * These will get called on each activation/deactivation of the object.
-  
-## Research
+
+#### Pooling with a `Poolable` Component 
+* Poolable Components are currently added to objects at runtime during instantiation by the Pooler.
+* This affects when references to the component are available.
+ * Can't be on Awake!
+ * Currently at OnEnable.
+* Could add Component manually in editor or in code using [RequireComponent]
+* [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
+
+---------------------------------------------------------------------------------  
+# Research
 
 ####Unity Live Training: [Object Pooling Link](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 * A lot of free scripts and tutorials on the subject.
