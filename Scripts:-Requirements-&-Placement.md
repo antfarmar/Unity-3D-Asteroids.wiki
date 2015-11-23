@@ -1,4 +1,4 @@
-## How to determine what objects get their own behavioural scripts?
+## How to determine which objects get their own behavioural scripts?
 
 **Example Problem:**
 
