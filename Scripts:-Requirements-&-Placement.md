@@ -5,6 +5,11 @@
 Does a Bullet require it's own script, or should the ShipShooter script handle them?
 * Bullets originate from the ship's firing method.
 * Should the ship then be responsible for repooling them after collisions or their lifetime expiry?
+  * Ususally done with a delayed `Invoke` or `Coroutine`.
+* How are timed `Invoke/Repeating` & `Coroutines` handled when deactivating objects?
+  * Invokes continue executing.
+  * Coroutines are cancelled.
+  * [Unity Answers thread](http://answers.unity3d.com/questions/458780/if-you-disable-a-gameobject-does-an-invokerepeatin.html)
 
 **Solution:**
 
