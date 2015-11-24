@@ -1,6 +1,6 @@
 `Transform` parent-child component relationship hierarchies:
 
-* provide for a convenient way to logicall organize the Hierarchy view.
+* provide for a convenient way to logically organize the Hierarchy view.
 * allow you to create and access iterable lists of children via the parent.
 * Example: Asteroids are parented to an empty Transform GO called Asteroids.
   * They appear all in one place (Asteroids) in the Hierarchy View.
