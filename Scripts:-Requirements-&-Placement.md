@@ -16,7 +16,7 @@ Does a Bullet require it's own script, or should the ShipShooter script handle t
 
 One way to determine this is that if the behaviour of an object, however simple, is _completely independent_ of another object (even those that are producing or require them), then write a separate Monobehavior script for them. This overcomes many problems(e.g. deactivations) that would occur if they were statically coupled in the same script.
 
-For instance, if we deactivate the ship, then all of its scripts will become deactivated. This may seem desirable, but if the ship is killed (then deactivated), then bullets that have already been fired and are still active in mid-flight will be in limbo and not pooled (if only using coroutines?). We could still pool them mid-flight (right before ship deactivation), but that is not the desired behaviour for bullets. Bullets then should have their own behavioural scripts.
+For instance, if we deactivate the ship, then all of its scripts will become deactivated. This may seem desirable, but if the ship is killed (then deactivated), then bullets that have already been fired and are still active in mid-flight will be in limbo and not pooled (if only using coroutines?). We could still pool them mid-flight (right before ship deactivation), but that is not the desired behaviour for bullets. They have their own separately defined lifetimes. Bullets then should have their own behavioural scripts.
 
 Also, having separate scripts for (even tightly-coupled) objects could also potentially prevent many unforeseen difficulties as the project grows in size/complexity.
 
