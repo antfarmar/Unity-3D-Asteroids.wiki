@@ -2,4 +2,4 @@ Invoke allows you to call a method by name (string), and a specified delay time 
 
 Coroutines can achieve the same effect with `yield return new WaitForSeconds(delay)`. Coroutines also offer more flexibility than Invoke:
 
-* Can pass parameters to the coroutine, where local references are saved in the stack.
+* Can pass parameters to the coroutine, where local references are saved in the call stack.
