@@ -17,8 +17,8 @@ An Asteroid is a fundamental game object, so it is clearly best implemented as a
 * Code-driven configurations/specializations are automated.
 
 ## Separate Prefabs for Specialization
-* Do we specialize instances (in the editor/in code) or make separate prefabs?
-  * e.g. If you have two asteroid types (e.g. big/small), and they only differ by their properties (e.g. mesh/scale/flags), should you make separate prefabs, separate prefabs for the properties only and link them in, configure them in the editor, or even do it in code?
+* Do we specialize instances programatically in code or make separate prefabs?
+  * e.g. If you have two asteroid types (e.g. big/small), and they only differ by their properties (e.g. mesh/scale/flags), should you make separate prefabs and configure them in the editor, or make separate prefabs for the properties only and link them in, or just do it in code?
 
 **Specialize Instances**
 * Less prefabs to fiddle with manually.
