@@ -5,14 +5,15 @@
 * Reusing Game Objects instead of destroying & instantiating them over and over again saves precious CPU cycles.
 * Pooling is a necessary runtime memory optimization for mobile games and large, complex games.
 * Memory allocation/deallocation(gc calls) is costly, esp. during runtime.
-* Zero-tolerance for Runtime Memory Allocation is a best practice.
-* See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample Pooling demo. [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+* Zero-tolerance for Runtime Memory Allocation is a best practice in game development.
+* See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample quick Pooling demo. [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+* [ObjectPool implementations can get quite complex & robust!](https://github.com/antfarmar/ObjectPool)
 
 * Using pools drastically changes workflow in Unity
   * GameObjects are simply activated/enabled & deactivated/disabled instead of instantiated/destroyed.
     * Objects are no longer disposable one-time-uses. You have to carefully watch/maintain their states.
   * You have to be more careful about what code you place in `OnEnable`/`OnDisable` events.
-    * These will get called on each activation/deactivation of the object.
+    * These functions will get called on every activation/deactivation of the object!
 
 #### Pooling with a `Poolable` Component 
 * Poolable Components are currently added to objects at runtime during instantiation by the Pooler.
