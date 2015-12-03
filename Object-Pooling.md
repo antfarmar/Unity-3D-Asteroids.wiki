@@ -9,6 +9,7 @@
 * See: [Architecting Games in Unity](https://www.youtube.com/watch?v=64uOVmQ5R1k) for a sample quick Pooling demo. [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
 * [ObjectPool implementations can get quite complex & robust!](https://github.com/antfarmar/ObjectPool/blob/master/Assets/ObjectPool/Scripts/ObjectPool.cs)
 
+#### Workflow Changes
 * Using pools drastically changes workflow in Unity
   * GameObjects are simply activated/enabled & deactivated/disabled instead of instantiated/destroyed.
     * Objects are no longer disposable one-time-uses. You have to carefully watch/maintain their states.
@@ -18,9 +19,9 @@
 #### Pooling with a `Poolable` Component 
 * Poolable Components are currently added to objects at runtime during instantiation by the Pooler.
 * This affects when references to the component are available.
- * Can't be on Awake!
- * Currently at OnEnable.
-* Could add Component manually in editor or in code using [RequireComponent]
+ * It can't be on Awake!
+ * It's currently at OnEnable.
+* We could instead add the Poolable Component manually in the editor or in code using the [RequireComponent(typeof (...))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute.
 * [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
 
 ---------------------------------------------------------------------------------  
