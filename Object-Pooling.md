@@ -25,6 +25,8 @@
 ---------------------------------------------------------------------------------  
 # Research
 
+[Source](https://theliquidfire.wordpress.com/2015/07/06/object-pooling/)
+
 ####Unity Live Training: [Object Pooling Link](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 * A lot of free scripts and tutorials on the subject.
 * Unity has provided one in a Live Training session.
