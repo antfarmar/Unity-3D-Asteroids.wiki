@@ -23,7 +23,7 @@
 * [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
 
 ---------------------------------------------------------------------------------  
-# Research
+# Some Select Research
 
 [Source](https://theliquidfire.wordpress.com/2015/07/06/object-pooling/)
 
