@@ -17,7 +17,7 @@
     * These functions will get called on every activation/deactivation of the object!
 
 #### Pooling with a `Poolable` Component 
-* `Poolable` Components are currently added to objects at runtime during instantiation by the Pooler.
+* Currently, `Poolable` Components are added to objects at runtime during instantiation by the Pooler.
 * This affects when references to the component are available.
  * It can't be on `Awake`!
  * It's currently at `OnEnable`.
@@ -47,7 +47,7 @@ public class Poolable : MonoBehaviour
 * A great introduction, not really production ready.
 * Improvable.
 
-####3 basic scripts:
+####3 basic scripts in their implementation:
 * A script which recycles a bullet after a period of time.
 * A script which rapidly fires bullets (which are reused from the object pool).
 * A script which manages the object pool itself.
@@ -159,7 +159,7 @@ public class ObjectPoolerScript : MonoBehaviour
 ####Reusability
 * The script itself was separated into its own `Component` in order to be reusable.
 * It is really only reusable between different projects.
-* It is not reusable within the same project:
+* It is _not_ reusable within the same project:
   * The script only holds a reference to a single prefab.
   * If you wanted to pool different types of bullets, powerups, or enemies, etc, you would need to use a new script for each one.
   * Note that you couldn’t simply add this `Component` multiple times and assign different prefabs:
@@ -170,7 +170,7 @@ public class ObjectPoolerScript : MonoBehaviour
 #### Size & Growth
 * Needs upper limits on growth.
 * Good: The system can initially populate the object pool.
-* Bad: It can grow whenever necessary.
+* Bad: It can grow whenever necessary, but that growth is unbounded.
   * Exponentially, since `List<T>` doubles in size after capacity met.
 
 
@@ -181,7 +181,7 @@ public class ObjectPoolerScript : MonoBehaviour
     * There is no way to know when a consumer will activate its object.
     * Hence, the pool might erroneously provide the same object to multiple consumers.
 * Because the pool is checking `activeInHierarchy`, any parent object which is disabled will cause the pooled object to become marked as reusable.
-    * May have been an unintended and unexpected consequence.
+    * May have an unintended and unexpected consequence.
 * The entire ancestral hierarchy has to be checked to determine whether or not an object is available for use
     * Much slower than having a boolean flag somewhere.
 * Never checks the validity of its own pooled items.
@@ -190,13 +190,14 @@ public class ObjectPoolerScript : MonoBehaviour
     * In a system where you pull objects out of a pool and add them back in, the pool could choose not to add objects which are null, and therefore add a degree of safety.
 
 ####Collections Used
-* Use a generic `Queue<>`: O(1) operations.
+* It uses a generic `List<>`.
+* Better to use a generic `Queue<>`: O(1) operations.
   * A Queue’s `Enqueue` and `Dequeue` methods are both O(1) operations regardless of the size of the system.
   * `List<>` would be somewhere between O(1) and O(n) depending on how quickly the object found a valid reusable object.
-    * Though `RemoveAt` from the end of a list in O(1) time as well.
+    * Though `RemoveAt` from the end of a list in O(1) time as well (emulates a `Stack`)
 
 # Queue Implementaion
-* Issue: Hot-reloading (recompile during playmode)
+* Minor Issue: Hot-reloading (recompile during playmode)
   * Hot-reloading requires you to not use any types which can't be serialized (such as Dictionaries).
   * Currently uses a Dictionary.
   
