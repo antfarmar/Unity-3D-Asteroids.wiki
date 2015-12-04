@@ -17,17 +17,16 @@
     * These functions will get called on every activation/deactivation of the object!
 
 #### Pooling with a `Poolable` Component 
-* Poolable Components are currently added to objects at runtime during instantiation by the Pooler.
+* `Poolable` Components are currently added to objects at runtime during instantiation by the Pooler.
 * This affects when references to the component are available.
  * It can't be on `Awake`!
  * It's currently at `OnEnable`.
-* We could instead add the Poolable Component manually in the editor or in code using the [RequireComponent(typeof (...))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute.
+* We could instead add the `Poolable` Component manually in the editor or in code using the [RequireComponent(typeof (...))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute.
 * [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
-
+* **Sample Code:**
 ```csharp
 using UnityEngine;
 using System.Collections;
-
 
 // Extends MonoBehaviour, so it's a Component. Makes an owner poolable.
 public class Poolable : MonoBehaviour
