@@ -38,3 +38,7 @@ There are many reasons why this might go wrong:
   * Don't put place code in here that naturally belongs in `Awake`/`Start`.
     * e.g. Once-only initializations & operations
 * Add [[FormerlySerializedAs("oldFieldName")](http://docs.unity3d.com/ScriptReference/Serialization.FormerlySerializedAsAttribute.html)] to fields _before_ renaming field.
+
+## Considerations
+
+It is better to take advantage of things like dictionaries, queues, static classes, object references, etc, rather than the minor advantages that hot-reloading provides. One should prefer clean, efficient, readable code and architecture over most things that would sacrifice it.
