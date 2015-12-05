@@ -2,16 +2,17 @@
 ***Asteroids, Bullets, Explosion Particle Systems, etc***
 
 #### General 
-* Object pooling is a common practice in games: objects are created once and recycled, not destroyed.
-* Reusing Game Objects instead of destroying & instantiating them over and over again saves precious CPU cycles.
-* Pooling is a necessary runtime memory optimization for mobile games and large, complex games.
-* Memory allocation & deallocation(gc calls) is costly, especially during runtime.
+* Object pooling is a common practice in games.
+* Objects are created once and recycled, not destroyed.
+* Reusing GameObjects instead of destroying & instantiating them over and over again saves precious CPU cycles.
+* Pooling is a necessary runtime memory optimization for mobile games and large, memory-intensive games.
+* Memory allocation & deallocation(gc calls) is costly, especially on the heap during runtime.
 * Zero-tolerance for _Runtime Memory Allocation_ is a best practice in game development.
 
 #### Quick Sample Implementations
-* [Unity Live Training: Object Pooling Video.](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
+* [Unity Live Training Video: Object Pooling](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
   * See Research below for source & analysis of this implementation, as well as an improved solution.
-* [Architecting Games in Unity.](https://youtu.be/64uOVmQ5R1k?t=1790) Bonus: [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+* [Architecting Games in Unity.](https://youtu.be/64uOVmQ5R1k?t=1790) Link to the [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
 * [ObjectPool implementations can also get quite complex & robust!](https://github.com/antfarmar/ObjectPool/blob/master/Assets/ObjectPool/Scripts/ObjectPool.cs)
 
 #### Workflow Changes
@@ -33,8 +34,7 @@
     * Though in Unity you can edit script execution order.
   * Could be in `Start` depending on where/when we create the pools.
   * It's currently during every `OnEnable` for safety.
-* We could also instead add the `Poolable` Component manually in the editor or in code using the [RequireComponent(typeof (Poolable))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute.
-* [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
+* We could also instead add the `Poolable` Component manually in the editor or in code using the [RequireComponent(typeof (Poolable))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute. [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
 
 * **Sample Code:**
 ```csharp
