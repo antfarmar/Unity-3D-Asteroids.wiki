@@ -1,12 +1,17 @@
-#Object Pooling
-***Asteroids, Bullets, Explosion Particle Systems***
+# Object Pooling
+***Asteroids, Bullets, Explosion Particle Systems, etc***
 
+#### General 
 * Object pooling is a common practice in games: objects are created once and recycled, not destroyed.
 * Reusing Game Objects instead of destroying & instantiating them over and over again saves precious CPU cycles.
 * Pooling is a necessary runtime memory optimization for mobile games and large, complex games.
 * Memory allocation & deallocation(gc calls) is costly, especially during runtime.
 * Zero-tolerance for _Runtime Memory Allocation_ is a best practice in game development.
-* See: [Architecting Games in Unity](https://youtu.be/64uOVmQ5R1k?t=1790) for a sample quick Pooling demo. [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+
+#### Quick Sample Implementations
+* [Unity Live Training: Object Pooling Video.](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
+  * See Research below for source & analysis of this implementation, as well as an improved solution.
+* [Architecting Games in Unity.](https://youtu.be/64uOVmQ5R1k?t=1790) Bonus: [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
 * [ObjectPool implementations can also get quite complex & robust!](https://github.com/antfarmar/ObjectPool/blob/master/Assets/ObjectPool/Scripts/ObjectPool.cs)
 
 #### Workflow Changes
@@ -20,8 +25,8 @@
     * `OnEnable` is a good place for runtime initializations and/or state changes/updates.
 
 #### Pooling with a `Poolable` Component
-* The solution currently used.
-* Creating a `Poolable` component allows `GameObjects` containing them to be poolable by a `Pooler`.
+* The solution currently used in this project.
+* Creating a `Poolable` component allows `GameObjects` containing them to be pooled by a `Pooler`.
 * `Poolable` components are added to objects at runtime during pool creation and object instantiation by the Pooler.
 * This affects when references to the component are available to other scripts.
   * It can't be on `Awake`!
