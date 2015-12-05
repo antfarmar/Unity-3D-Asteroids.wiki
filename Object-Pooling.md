@@ -28,6 +28,7 @@
 #### Pooling with a `Poolable` Component
 * The solution currently used in this project.
 * Creating a `Poolable` component allows `GameObjects` containing them to be pooled by a `Pooler`.
+* The `GameObject` can be referenced and hence be controlled via its `Poolable` component.
 * `Poolable` components are added to objects at runtime during pool creation and object instantiation by the Pooler.
 * This affects when references to the component are available to other scripts.
   * It can't be on `Awake`!
@@ -36,7 +37,7 @@
   * It's currently during every `OnEnable` for safety.
 * We could also instead add the `Poolable` Component manually in the editor or in code using the [RequireComponent(typeof (Poolable))](http://docs.unity3d.com/ScriptReference/RequireComponent.html) attribute. [Issues Link](https://github.com/antfarmar/Unity-3D-Asteroids/issues/9)
 
-* **Sample Code:**
+**Sample Code:**
 ```csharp
 using UnityEngine;
 using System.Collections;
