@@ -12,9 +12,9 @@
 #### Workflow Changes
 * Using pools drastically changes workflow in Unity.
   * GameObjects are simply activated/enabled & deactivated/disabled instead of instantiated/destroyed.
-    * Objects are no longer disposable one-time-uses. You have to carefully watch/maintain their states.
-      * Remember that `Awake` & `Start` are only called once in the lifetime of a `Component`!
-      * They can't be used for implicit subsequent initializations. (Can be called explicitly in code, though.)
+  * Objects are no longer disposable one-time-uses. You have to carefully watch/maintain their states.
+    * Remember that `Awake` & `Start` are _only called once_ in the lifetime of a `Component`!
+    * They can't be used for implicit subsequent initializations. (Can be called explicitly in code, though.)
   * You have to be more careful about what code you place in `OnEnable`/`OnDisable` events.
     * These functions will get called on every activation/deactivation of the object!
     * `OnEnable` is a good place for runtime initializations and/or state changes/updates.
