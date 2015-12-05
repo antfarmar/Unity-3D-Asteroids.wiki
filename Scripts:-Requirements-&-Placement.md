@@ -2,7 +2,7 @@
 
 **Example Problem:**
 
-Does a Bullet require it's own script, or should the ShipShooter script handle them?
+Does a `Bullet` require it's own script, or should the `ShipShooter` script handle them?
 * Bullets originate from the ship's firing script.
 * Should the ship then be responsible for repooling them after collisions or their lifetime expiry?
   * Ususally done with a delayed `Invoke` or `Coroutine`.
@@ -20,4 +20,4 @@ For instance, if we deactivate the ship, then all of its scripts will become dea
 
 Also, having separate scripts for (even tightly-coupled) objects could also potentially prevent many unforeseen difficulties as the project grows in size/complexity.
 
-***Side Note: Be mindful of Parent-Child Transform relationships when activating/deactivating gameobjects: Deactivating parents also deactivate children!***
+***Side Note:*** Be mindful of Parent-Child Transform relationships when activating/deactivating game objects: Deactivating parents also deactivate children!
