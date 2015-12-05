@@ -207,7 +207,8 @@ public class ObjectPoolerScript : MonoBehaviour
     * Though `RemoveAt` from the end of a list in O(1) time as well (emulates a `Stack`)
 
 
-# An Improved Sample Implementaion: Queue + Dictionary + Poolable Component
+# An Improved Sample Implementaion
+#### Pool Queues + Dictionary + Poolable Component
 
 * Minor Issue: Hot-reloading (recompile during playmode)
   * Hot-reloading requires you to not use any types which can't be serialized (such as Dictionaries).
@@ -231,7 +232,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 
-// A pool that stores objects made from prefabs.
+// A pool that stores objects made from a prefab.
 public class Pool
 {
     public GameObject prefab;
@@ -240,7 +241,7 @@ public class Pool
 }
 
 
-// Singleton Pattern.
+// Manages pools for clients. Singleton Pattern (lazy instantiation).
 public class ObjectPooler : MonoBehaviour
 {
 
