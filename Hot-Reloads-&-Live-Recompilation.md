@@ -41,4 +41,4 @@ There are many reasons why this might go wrong:
 
 ## Considerations
 
-It is better to take advantage of things like dictionaries, queues, static classes, object references, etc, rather than the minor advantages that hot-reloading provides. One should prefer clean, efficient, readable code and architecture over most things that would sacrifice it.
+It is better to take advantage of things like dictionaries, queues, static classes, object references, etc, rather than the minor advantages that hot-reloading provides (which is probably not sustainable as a project grows anyhow). One should prefer clean, efficient, readable code and architecture over most things that would sacrifice it.
