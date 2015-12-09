@@ -4,7 +4,7 @@
 1. _Progress_ is better than _analysis paralysis_.
 1. Favor _simplicity_ over _complexity_.
 1. Everything should be made _as simple as possible_, but not simpler.
-
+1. Readability and maintainability of code should not be sacrificed for clever hacks.
 
 
 
