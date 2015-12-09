@@ -1,5 +1,5 @@
 1. There is _no perfect design_.
-1. There are _some optimal designs_, depending on your criteria, but you _can't determine them beforehand_.
+1. There are _some optimal designs_, but you _can't determine them beforehand_.
 1. There are _many good enough designs_, and you should establish one _before writing any code_.
 1. _Progress_ is better than _analysis paralysis_.
 1. Favor _simplicity_ over _complexity_.
