@@ -32,3 +32,8 @@ public void OnBecameInvisible()
         //gameObject.SetActive(true);
 }
 ```
+## Considerations
+
+Implementing screen wrapping based of off "visibilty" functions in Unity's API is not the proper way to get a stable, robust, and bug-free algorithm. It would be preferable to base it off of discrete bounds. For this reason, the algorithm has been redesigned to strictly use screen bounds as well as object bounds to determine "invisibility".
+
+See an implementation: [`Screenwrapper.cs`](https://github.com/antfarmar/Unity-3D-Asteroids/blob/a66e1dbb24040bbcbbc1ea6bed27f11658560775/Assets/Asteroids/Scripts/MicroBehaviours/ScreenWrapper.cs)
