@@ -1,6 +1,7 @@
 # Script Serialization
 
 [Blog Post](http://blogs.unity3d.com/2012/10/25/unity-serialization/)
+
 [Manual entry](http://docs.unity3d.com/Manual/script-Serialization.html)
 
 ***Serialization of “things” is at the very core of Unity.***
