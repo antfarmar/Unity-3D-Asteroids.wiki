@@ -13,6 +13,7 @@
 * [Unity Live Training Video: Object Pooling](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
   * See Research below for source & analysis of this implementation, as well as an improved solution.
 * [Architecting Games in Unity.](https://youtu.be/64uOVmQ5R1k?t=1790) Link to the [\[sample code\]](https://www.dropbox.com/s/zb9hbzrmglnb52e/Template.zip)
+* [Catlike Coding Tutorial](http://catlikecoding.com/unity/tutorials/object-pools/)
 * [ObjectPool implementations can also get quite complex & robust!](https://github.com/antfarmar/ObjectPool/blob/master/Assets/ObjectPool/Scripts/ObjectPool.cs)
 
 #### Workflow Changes
