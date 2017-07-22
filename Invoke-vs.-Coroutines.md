@@ -4,14 +4,14 @@
 
 * You can pass parameters to the coroutine, where local references are saved in the call stack.
 
-### Deactivated Game Objects: Difference between Invoke & coroutines
+### Deactivated Game Objects: Difference between Invoke & Coroutines
 
 - Deactivating a game object does not stop the `Invoke\Repeating()`.
   - To deactivate the whole game object: `gameObject.SetActive(false)`
-- Deactiving just the script component itself does not stop the Invoke\Repeating().
+- Deactivating just the script component itself does not stop the Invoke\Repeating().
   - To deactivate just the script component: `this.enabled = false`
-- BUT NOTE THAT COROUTINES ARE DIFFERENT
-  - Note however that ordinary coroutines, do indeed get stopped, when you deactivate the game object. However if you deactivate only script itself then the coroutine does keep going.
+- BUT NOTE THAT COROUTINES ARE DIFFERENT:
+  - Ordinary coroutines do indeed get stopped when you deactivate the game object. However, if you deactivate only the script itself, then the coroutine does keep going.
 
 For `InvokeRepeating`:
 
