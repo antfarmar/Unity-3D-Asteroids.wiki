@@ -24,4 +24,4 @@
 
 * **Level:** Level building
 
-* **Objects:**Pooling, De/Activating, Registering
+* **Objects:** Pooling, De/Activating, Registering
