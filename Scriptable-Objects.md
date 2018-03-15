@@ -1,5 +1,5 @@
-##`ScriptableObject`
-[Manual](http://docs.unity3d.com/Manual/class-ScriptableObject.html)
+## `ScriptableObject`
+[ScriptableObject Manual Entry](http://docs.unity3d.com/Manual/class-ScriptableObject.html)
 
 A class you can derive from if you want to create objects that don't need to be attached to game objects.
 This is most useful for assets which are only meant to store data.
