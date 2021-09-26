@@ -64,8 +64,7 @@ public class Poolable : MonoBehaviour
 
 [Unity Live Training: Object Pooling Video](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 
-####3 basic scripts in their implementation:
-
+#### 3 basic scripts in their implementation:
 * A script which recycles a bullet after a period of time.
 * A script which rapidly fires bullets (which are reused from the object pool).
 * A script which manages the object pool itself.
@@ -174,7 +173,7 @@ public class ObjectPoolerScript : MonoBehaviour
 * There are several areas for improvement...
 
 ## What Could Be Improved
-####Reusability
+#### Reusability
 * The script itself was separated into its own `Component` in order to be reusable.
 * It is really only reusable between different projects.
 * It is _not_ reusable within the same project:
@@ -207,7 +206,7 @@ public class ObjectPoolerScript : MonoBehaviour
     * The pool manager will then crash the next time it checks the index of the destroyed object.
     * In a system where you pull objects out of a pool and add them back in, the pool could choose not to add objects which are null, and therefore add a degree of safety.
 
-####Collections Used
+#### Collections Used
 * It uses a generic `List<>`.
 * Better to use a generic `Queue<>`: O(1) operations.
   * A Queue’s `Enqueue` and `Dequeue` methods are both O(1) operations regardless of the size of the system.
