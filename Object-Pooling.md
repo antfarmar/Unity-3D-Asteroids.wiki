@@ -65,6 +65,7 @@ public class Poolable : MonoBehaviour
 [Unity Live Training: Object Pooling Video](http://unity3d.com/learn/tutorials/modules/beginner/live-training-archive/object-pooling)
 
 ####3 basic scripts in their implementation:
+
 * A script which recycles a bullet after a period of time.
 * A script which rapidly fires bullets (which are reused from the object pool).
 * A script which manages the object pool itself.
